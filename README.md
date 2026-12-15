@@ -17,3 +17,12 @@ Número provisório transcrito da placa: +55 19 98456-6118. Confirme a leitura e
 
 ## Antes de lançar oficialmente
 Confirmar marca, contato, autorização de uso, serviços, área atendida, dados empresariais, responsável técnico quando aplicável, fotos/vídeo reais e informações legais. Atualizar título/descrição, canonical absoluta, Open Graph com imagem pública, favicon, sitemap com URLs absolutas e robots; retirar noindex apenas após autorização, validação do conteúdo e deployment. Configurar GSC e GA4 se autorizado, sem transmitir PII. Testar HTTPS, 200/404, HTML inicial, mobile, acessibilidade, Core Web Vitals, botões, consentimento e eventos. A demo não afirma possuir credenciais, garantias de água, vazão ou instalações realizadas.
+
+
+## Assets visuais incluídos
+
+- `assets/hero-perfuracao.mp4` — vídeo do hero
+- `assets/chacara-sitio.webp` — card Chácaras e sítios
+- `assets/agronegocio.jpg` — card Agronegócio
+- `assets/industrias.webp` — card Indústrias
+- `assets/condominios.webp` — card Condomínios
